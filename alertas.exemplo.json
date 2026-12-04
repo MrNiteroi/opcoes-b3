@@ -1,0 +1,7 @@
+{
+  "alertas": [
+    {"ativo": "PETR4", "abaixo": [35.0, 33.0], "acima": [40.0], "queda_1h_pct": 2},
+    {"ativo": "VALE3", "abaixo": [55.0], "acima": [65.0, 70.0]},
+    {"ativo": "ITUB4", "abaixo": [30.0], "acima": []}
+  ]
+}

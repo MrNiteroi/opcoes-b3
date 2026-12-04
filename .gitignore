@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Regras e dados pessoais: nunca versionar (os modelos *.exemplo.json ficam)
+alertas.json
+notificacao.json
+carteira*.json
+*.csv
